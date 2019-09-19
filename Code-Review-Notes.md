@@ -33,3 +33,11 @@ Session
 
 
 ## Code Review 2 (9/17/20)
+
+- reconsider how items are being stored in the cart - maybe only store the item id?
+- include quantity in order table
+- maybe adding unauthenticated users?
+- make adding products more restful by including an item id
+- fix price stuff for order history
+- clean up data in store
+- admin stuff before oauth
