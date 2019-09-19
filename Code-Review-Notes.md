@@ -1,4 +1,4 @@
-# Code Review 1 (9/17/20)
+## Code Review 1 (9/17/20)
 
 separate categories table
 - allows product to have many categories and categories to have many products
@@ -32,4 +32,4 @@ Session
 
 
 
-
+## Code Review 2 (9/17/20)
