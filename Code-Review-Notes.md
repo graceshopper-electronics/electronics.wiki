@@ -32,7 +32,7 @@ Session
 
 
 
-## Code Review 2 (9/17/20)
+## Code Review 2 (9/19/20)
 
 - reconsider how items are being stored in the cart - maybe only store the item id?
 - include quantity in order table
