@@ -41,3 +41,29 @@ Session
 - fix price stuff for order history
 - clean up data in store
 - admin stuff before oauth
+
+
+
+## Code Review 3 (9/23/20)
+
+- [ ] add categories to seed
+- [ ] work on login
+- [ ] change css file to work
+- [ ] resolve conflict for order history - by reordering routes and taking care of logic
+- [ ] fix description form with some form validation
+- [ ] make update category more intuitive
+- [ ] change the axios request to grab reviews and post them to a thunk
+- [ ] make a logout button
+- [ ] make an add to cart notification
+- [ ] add to cart from single item
+- [ ] make the change quantity functionality more obvious
+- [ ] change seed data to not be Chris's address
+- [ ] fix order quantity bug
+- [ ] decrease items inventories when you place order
+- [ ] fix login refresh bug
+- [ ] fix quantity merge bug so that the correct quantity is displayed on the front-end
+- [ ] check order associations after the merge - check to see how many orders are being referenced
+- [ ] fix 'categorey' typo
+- [ ] use history.push from the route params to use the offset to make routes restful and make the page number show up in the browser
+- [ ] make it possible to filter for multiple categories
+
